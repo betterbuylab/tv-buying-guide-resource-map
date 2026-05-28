@@ -1,0 +1,58 @@
+{
+  "website": [
+    {
+      "url": "https://www.betterbuylab.com/tv",
+      "anchor": "Better Buy Lab category hubs",
+      "path": "/tv"
+    },
+    {
+      "url": "https://www.betterbuylab.com/tv/best-tvs",
+      "anchor": "Better Buy Lab tv guide",
+      "path": "/tv/best-tvs"
+    },
+    {
+      "url": "https://www.betterbuylab.com/tv/best-oled-tvs",
+      "anchor": "Better Buy Lab tv guide",
+      "path": "/tv/best-oled-tvs"
+    },
+    {
+      "url": "https://www.betterbuylab.com/tv/best-gaming-tvs",
+      "anchor": "Better Buy Lab tv guide",
+      "path": "/tv/best-gaming-tvs"
+    },
+    {
+      "url": "https://www.betterbuylab.com/tv/best-65-inch-tvs",
+      "anchor": "Better Buy Lab tv guide",
+      "path": "/tv/best-65-inch-tvs"
+    },
+    {
+      "url": "https://www.betterbuylab.com/tv/best-tv-under-500",
+      "anchor": "Better Buy Lab tv guide",
+      "path": "/tv/best-tv-under-500"
+    },
+    {
+      "url": "https://www.betterbuylab.com/tv/oled-vs-mini-led",
+      "anchor": "Better Buy Lab TV guide",
+      "path": "/tv/oled-vs-mini-led"
+    },
+    {
+      "url": "https://www.betterbuylab.com/compare/samsung-s95f-vs-samsung-s90f",
+      "anchor": "related Better Buy Lab comparison",
+      "path": "/compare/samsung-s95f-vs-samsung-s90f"
+    }
+  ],
+  "github": [
+    {
+      "url": "https://github.com/betterbuylab/better-buy-lab-resources",
+      "anchor": "central hub"
+    },
+    {
+      "url": "https://github.com/betterbuylab/home-theater-projector-resource-map",
+      "anchor": "home-theater-projector-resource-map"
+    },
+    {
+      "url": "https://github.com/betterbuylab/monitor-desk-buying-resource-map",
+      "anchor": "monitor-desk-buying-resource-map"
+    }
+  ]
+}

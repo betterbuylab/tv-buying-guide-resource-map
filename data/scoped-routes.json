@@ -1,0 +1,162 @@
+{
+  "guides": [
+    {
+      "path": "/tv",
+      "url": "https://www.betterbuylab.com/tv",
+      "pageType": "category"
+    },
+    {
+      "path": "/tv/best-tvs",
+      "url": "https://www.betterbuylab.com/tv/best-tvs",
+      "pageType": "buying-guide"
+    },
+    {
+      "path": "/tv/best-oled-tvs",
+      "url": "https://www.betterbuylab.com/tv/best-oled-tvs",
+      "pageType": "buying-guide"
+    },
+    {
+      "path": "/tv/best-gaming-tvs",
+      "url": "https://www.betterbuylab.com/tv/best-gaming-tvs",
+      "pageType": "buying-guide"
+    },
+    {
+      "path": "/tv/best-65-inch-tvs",
+      "url": "https://www.betterbuylab.com/tv/best-65-inch-tvs",
+      "pageType": "buying-guide"
+    },
+    {
+      "path": "/tv/best-tv-under-500",
+      "url": "https://www.betterbuylab.com/tv/best-tv-under-500",
+      "pageType": "buying-guide"
+    },
+    {
+      "path": "/tv/oled-vs-mini-led",
+      "url": "https://www.betterbuylab.com/tv/oled-vs-mini-led",
+      "pageType": "explainer"
+    },
+    {
+      "path": "/compare/samsung-s95f-vs-samsung-s90f",
+      "url": "https://www.betterbuylab.com/compare/samsung-s95f-vs-samsung-s90f",
+      "pageType": "comparison"
+    }
+  ],
+  "productNotes": [
+    {
+      "path": "/reviews/hisense-ax5140q-qx5140q",
+      "url": "https://www.betterbuylab.com/reviews/hisense-ax5140q-qx5140q"
+    },
+    {
+      "path": "/reviews/hisense-m2-pro",
+      "url": "https://www.betterbuylab.com/reviews/hisense-m2-pro"
+    },
+    {
+      "path": "/reviews/hisense-px3-pro",
+      "url": "https://www.betterbuylab.com/reviews/hisense-px3-pro"
+    },
+    {
+      "path": "/reviews/hisense-qd6qf-65-inch",
+      "url": "https://www.betterbuylab.com/reviews/hisense-qd6qf-65-inch"
+    },
+    {
+      "path": "/reviews/hisense-qd6qf",
+      "url": "https://www.betterbuylab.com/reviews/hisense-qd6qf"
+    },
+    {
+      "path": "/reviews/hisense-u65qf",
+      "url": "https://www.betterbuylab.com/reviews/hisense-u65qf"
+    },
+    {
+      "path": "/reviews/lg-24gs65f-b",
+      "url": "https://www.betterbuylab.com/reviews/lg-24gs65f-b"
+    },
+    {
+      "path": "/reviews/lg-27gx790b-b",
+      "url": "https://www.betterbuylab.com/reviews/lg-27gx790b-b"
+    },
+    {
+      "path": "/reviews/lg-b5-oled",
+      "url": "https://www.betterbuylab.com/reviews/lg-b5-oled"
+    },
+    {
+      "path": "/reviews/lg-c5-oled",
+      "url": "https://www.betterbuylab.com/reviews/lg-c5-oled"
+    },
+    {
+      "path": "/reviews/lg-g6-65-inch",
+      "url": "https://www.betterbuylab.com/reviews/lg-g6-65-inch"
+    },
+    {
+      "path": "/reviews/lg-g6-oled",
+      "url": "https://www.betterbuylab.com/reviews/lg-g6-oled"
+    },
+    {
+      "path": "/reviews/samsung-bespoke-ai-jet-ultra",
+      "url": "https://www.betterbuylab.com/reviews/samsung-bespoke-ai-jet-ultra"
+    },
+    {
+      "path": "/reviews/samsung-galaxy-book4",
+      "url": "https://www.betterbuylab.com/reviews/samsung-galaxy-book4"
+    },
+    {
+      "path": "/reviews/samsung-galaxy-buds4-pro",
+      "url": "https://www.betterbuylab.com/reviews/samsung-galaxy-buds4-pro"
+    },
+    {
+      "path": "/reviews/samsung-hw-q990f",
+      "url": "https://www.betterbuylab.com/reviews/samsung-hw-q990f"
+    },
+    {
+      "path": "/reviews/samsung-s90f-oled",
+      "url": "https://www.betterbuylab.com/reviews/samsung-s90f-oled"
+    },
+    {
+      "path": "/reviews/samsung-s95f-65-inch",
+      "url": "https://www.betterbuylab.com/reviews/samsung-s95f-65-inch"
+    },
+    {
+      "path": "/reviews/samsung-s95f-oled",
+      "url": "https://www.betterbuylab.com/reviews/samsung-s95f-oled"
+    },
+    {
+      "path": "/reviews/sony-bravia-8-oled",
+      "url": "https://www.betterbuylab.com/reviews/sony-bravia-8-oled"
+    },
+    {
+      "path": "/reviews/tcl-55qm6k",
+      "url": "https://www.betterbuylab.com/reviews/tcl-55qm6k"
+    },
+    {
+      "path": "/reviews/tcl-qm5k-65-inch",
+      "url": "https://www.betterbuylab.com/reviews/tcl-qm5k-65-inch"
+    },
+    {
+      "path": "/reviews/tcl-qm6k-65-inch",
+      "url": "https://www.betterbuylab.com/reviews/tcl-qm6k-65-inch"
+    },
+    {
+      "path": "/reviews/tcl-qm6k",
+      "url": "https://www.betterbuylab.com/reviews/tcl-qm6k"
+    },
+    {
+      "path": "/reviews/tcl-qm7k-65-inch",
+      "url": "https://www.betterbuylab.com/reviews/tcl-qm7k-65-inch"
+    },
+    {
+      "path": "/reviews/tcl-qm7k",
+      "url": "https://www.betterbuylab.com/reviews/tcl-qm7k"
+    },
+    {
+      "path": "/reviews/tcl-qm8k-65-inch",
+      "url": "https://www.betterbuylab.com/reviews/tcl-qm8k-65-inch"
+    },
+    {
+      "path": "/reviews/tcl-qm8k",
+      "url": "https://www.betterbuylab.com/reviews/tcl-qm8k"
+    },
+    {
+      "path": "/reviews/tcl-s551g",
+      "url": "https://www.betterbuylab.com/reviews/tcl-s551g"
+    }
+  ]
+}

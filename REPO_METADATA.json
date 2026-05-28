@@ -1,0 +1,31 @@
+{
+  "repoName": "tv-buying-guide-resource-map",
+  "description": "Maps Better Buy Lab TV guides, OLED and Mini LED explainers, gaming TV paths, and TV product notes.",
+  "homepage": "https://www.betterbuylab.com/tv",
+  "topics": [
+    "tv-buying-guide",
+    "oled-tv",
+    "gaming-tv",
+    "home-theater",
+    "buying-guides",
+    "product-research",
+    "betterbuylab",
+    "consumer-electronics"
+  ],
+  "visibility": "public",
+  "pinnedRecommendation": true,
+  "primaryWebsitePages": [
+    "/tv",
+    "/tv/best-tvs",
+    "/tv/best-oled-tvs",
+    "/tv/best-gaming-tvs",
+    "/tv/best-65-inch-tvs",
+    "/tv/best-tv-under-500"
+  ],
+  "siblingRepos": [
+    "better-buy-lab-resources",
+    "home-theater-projector-resource-map",
+    "monitor-desk-buying-resource-map"
+  ],
+  "complianceNotes": "Scoped README links only; no live price language."
+}
